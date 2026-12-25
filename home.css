@@ -769,6 +769,36 @@ button {
   margin: 18px 24px 24px;
 }
 
+.distributedkvs-card {
+  padding: 0;
+  overflow: hidden;
+  gap: 0;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.distributedkvs-card::before {
+  content: "";
+  display: block;
+  width: 100%;
+  aspect-ratio: 1340 / 720;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.01), rgba(8, 7, 20, 0.06)),
+    url("distributedkvs-preview.png") center / cover no-repeat;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.distributedkvs-card .project-card-header {
+  padding: 18px 24px 0;
+}
+
+.distributedkvs-card .project-tags {
+  padding: 18px 24px 0;
+}
+
+.distributedkvs-card .project-links {
+  margin: 18px 24px 24px;
+}
+
 .project-card-header {
   display: flex;
   align-items: flex-start;
