@@ -769,6 +769,18 @@ button {
   margin: 18px 24px 24px;
 }
 
+body.light-mode .khalfintrack-card::before {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.01), rgba(8, 7, 20, 0.08)),
+    url("khalfintrack-preview.png") center / cover no-repeat;
+}
+
+body:not(.light-mode) .khalfintrack-card::before {
+  background:
+    linear-gradient(180deg, rgba(8, 7, 20, 0.02), rgba(8, 7, 20, 0.16)),
+    url("khalfintrack-preview-dark.png") center / cover no-repeat;
+}
+
 .distributedkvs-card {
   padding: 0;
   overflow: hidden;
@@ -797,6 +809,72 @@ button {
 
 .distributedkvs-card .project-links {
   margin: 18px 24px 24px;
+}
+
+.url-shortener-card {
+  padding: 0;
+  overflow: hidden;
+  gap: 0;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.url-shortener-card::before {
+  content: "";
+  display: block;
+  width: 100%;
+  aspect-ratio: 1340 / 720;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.01), rgba(8, 7, 20, 0.06)),
+    url("url-shortener-preview.png") center / cover no-repeat;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.url-shortener-card .project-card-header {
+  padding: 18px 24px 0;
+}
+
+.url-shortener-card .project-tags {
+  padding: 18px 24px 0;
+}
+
+.url-shortener-card .project-links {
+  margin: 18px 24px 24px;
+}
+
+body.light-mode .khalnote-card::before {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.01), rgba(8, 7, 20, 0.06)),
+    url("khalnote-preview-light.png") center / cover no-repeat;
+}
+
+body:not(.light-mode) .khalnote-card::before {
+  background:
+    linear-gradient(180deg, rgba(8, 7, 20, 0.02), rgba(8, 7, 20, 0.16)),
+    url("khalnote-preview.png") center / cover no-repeat;
+}
+
+body.light-mode .url-shortener-card::before {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.01), rgba(8, 7, 20, 0.06)),
+    url("url-shortener-preview.png") center / cover no-repeat;
+}
+
+body:not(.light-mode) .url-shortener-card::before {
+  background:
+    linear-gradient(180deg, rgba(8, 7, 20, 0.02), rgba(8, 7, 20, 0.16)),
+    url("url-shortener-preview-dark.png") center / cover no-repeat;
+}
+
+body.light-mode .distributedkvs-card::before {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.01), rgba(8, 7, 20, 0.06)),
+    url("distributedkvs-preview.png") center / cover no-repeat;
+}
+
+body:not(.light-mode) .distributedkvs-card::before {
+  background:
+    linear-gradient(180deg, rgba(8, 7, 20, 0.02), rgba(8, 7, 20, 0.16)),
+    url("distributedkvs-preview-dark.png") center / cover no-repeat;
 }
 
 .project-card-header {
